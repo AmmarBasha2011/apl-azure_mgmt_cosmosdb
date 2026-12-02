@@ -1,0 +1,20 @@
+{
+  "name": "azure_mgmt_cosmosdb",
+  "package": "azure-mgmt-cosmosdb",
+  "version": "1.0.0",
+  "title": "مكتبة azure_mgmt_cosmosdb — إدارة كوزموس للغة APL",
+  "description": "إدارة كوزموس. كلمات عربية للغة APL تلف حزمة azure.mgmt.cosmosdb.",
+  "entry": "azure_mgmt_cosmosdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "azure-mgmt-cosmosdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "azure_mgmt_cosmosdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-azure_mgmt_cosmosdb"
+}
